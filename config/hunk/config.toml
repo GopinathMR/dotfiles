@@ -1,6 +1,6 @@
-theme = "catppuccin-mocha"     # any built-in theme id, auto, or custom
-mode = "auto"                  # auto, split, stack
-vcs = "git"                    # git, jj, sl
+theme = "catppuccin-mocha"
+mode = "unified"
+vcs = "ws"
 watch = true
 exclude_untracked = false
 line_numbers = true
@@ -8,3 +8,6 @@ wrap_lines = false
 menu_bar = true
 agent_notes = true
 transparent_background = false
+hunk_headers = true
+copy_decorations = false
+cursor_line = "row"
