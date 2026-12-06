@@ -1,0 +1,253 @@
+# Sol.app's built-in look. Every key the app reads is here, for both modes.
+#
+# To make your own theme, copy this file to ~/.config/rangr/themes/<name>.toml,
+# change what you want (any key you leave out keeps this file's value), and set
+#
+#   [ui.theme]
+#   name = "<name>"
+#
+# in ~/.config/rangr/rangr-app-config.toml. Every key is described in
+# docs/theming.md in the sol-app repo.
+#
+# Colors: "#RGB", "#RRGGBB", "#RRGGBBAA", a name (green, zed-green, lightGray,
+# gray, red, orange, yellow, blue), "$name" for an entry in this section's
+# [palette], or "system" for the macOS default of that spot.
+
+[meta]
+name = "Default"
+description = "Sol.app's built-in look"
+
+# ---------------------------------------------------------------------------
+[dark.palette]
+
+[dark.fonts]
+ui = { family = "PT Sans", size = 13.0 }
+ui_caption_delta = -2.0
+ui_title_delta = 3.0
+code = { family = "", size = 13.0 }
+
+[dark.chrome]
+bar_background = "system"
+text_secondary = "system"
+search_highlight = "system"
+search_highlight_opacity = 0.25
+notice_icon = "yellow"
+notice_background = "yellow"
+notice_background_opacity = 0.12
+
+[dark.workspace_bar]
+background = "#3a3a3c"
+selected_background = "#1e6b35"
+border = "blue"
+text = "#FFFFFF"
+selected_text = "#FFFFFF"
+corner_radius = 6.0
+
+[dark.agents]
+running = "green"
+waiting = "#FF8C00"
+idle = "lightGray"
+done = "#0A84FF"
+dot_size = 8.0
+pulse_opacity = 0.25
+
+[dark.explorer]
+modified = "zed-green"
+untracked = "zed-green"
+staged = "zed-green"
+deleted = "zed-green"
+ignored = "system"
+decoration_color = "#7AB8FF"
+decoration_font = ""
+decoration_bold = false
+decoration_italic = true
+
+[dark.explorer.decoration_colors]
+main = "#8E8E93"
+
+[dark.editor]
+background = "#1F1F21"
+text = "#D9D9D9"
+insertion_point = "#F2F2F2"
+invisibles = "#595959"
+line_highlight = "#FFFFFF0F"
+selection = "#335280"
+
+[dark.editor.syntax]
+keyword = { color = "#EB669E", bold = true, italic = false }
+function = { color = "#8CC7F5", bold = false, italic = false }
+type = { color = "#73D1C7", bold = false, italic = false }
+attribute = { color = "#CCA86B", bold = false, italic = false }
+variable = { color = "#99CCFA", bold = false, italic = false }
+constant = { color = "#BD94FA", bold = false, italic = false }
+number = { color = "#D6A866", bold = false, italic = false }
+string = { color = "#A6D680", bold = false, italic = false }
+character = { color = "#A6D680", bold = false, italic = false }
+comment = { color = "#808080", bold = false, italic = true }
+
+[dark.markdown]
+body-font = { family = "", size = 16.0 }
+mono-font = { family = "" }
+heading-scales = [2.0, 1.6, 1.35, 1.15, 1.0, 0.9]
+line-spacing = 4.0
+paragraph-spacing = 10.0
+max-width = 860.0
+heading-numbering = false
+
+[dark.markdown.colors]
+background = "#1E1F22"
+text = "#D4D4D4"
+secondary-text = "#9DA3AD"
+heading = "#ECECEC"
+link = "#6CB6FF"
+code-background = "#2B2D31"
+code-text = "#D4D4D4"
+quote-bar = "#4A4D55"
+highlight = "#6B5B00"
+rule = "#3A3D44"
+table-border = "#4A4D55"
+table-header = "#2B2D31"
+selection = "#264F78"
+note = "#4493F8"
+tip = "#3FB950"
+important = "#AB7DF8"
+warning = "#D29922"
+caution = "#F85149"
+
+[dark.markdown.code-tokens]
+keyword = "#C678DD"
+string = "#98C379"
+comment = "#7F848E"
+number = "#D19A66"
+function = "#61AFEF"
+"function.call" = "#61AFEF"
+type = "#E5C07B"
+constant = "#D19A66"
+"variable.builtin" = "#E06C75"
+property = "#E06C75"
+operator = "#ABB2BF"
+constructor = "#E5C07B"
+attribute = "#D19A66"
+tag = "#E06C75"
+boolean = "#D19A66"
+
+# Ghostty config keys, passed as-is when a terminal starts (font-family,
+# font-size, background, foreground, cursor-color, selection-background,
+# palette = ["0=#1d1f21", ...]). Empty = Ghostty's own settings.
+[dark.terminal]
+
+# ---------------------------------------------------------------------------
+[light.palette]
+
+[light.fonts]
+ui = { family = "PT Sans", size = 13.0 }
+ui_caption_delta = -2.0
+ui_title_delta = 3.0
+code = { family = "", size = 13.0 }
+
+[light.chrome]
+bar_background = "system"
+text_secondary = "system"
+search_highlight = "system"
+search_highlight_opacity = 0.25
+notice_icon = "yellow"
+notice_background = "yellow"
+notice_background_opacity = 0.12
+
+[light.workspace_bar]
+background = "#3a3a3c"
+selected_background = "#1e6b35"
+border = "blue"
+text = "#FFFFFF"
+selected_text = "#FFFFFF"
+corner_radius = 6.0
+
+[light.agents]
+running = "green"
+waiting = "#FF8C00"
+idle = "lightGray"
+done = "#0A84FF"
+dot_size = 8.0
+pulse_opacity = 0.25
+
+[light.explorer]
+modified = "zed-green"
+untracked = "zed-green"
+staged = "zed-green"
+deleted = "zed-green"
+ignored = "system"
+decoration_color = "#4A90F7"
+decoration_font = ""
+decoration_bold = false
+decoration_italic = false
+
+[light.explorer.decoration_colors]
+main = "#8E8E93"
+
+[light.editor]
+background = "#FFFFFF"
+text = "#212121"
+insertion_point = "#1A1A1A"
+invisibles = "#BFBFBF"
+line_highlight = "#0000000D"
+selection = "#B3D4FF"
+
+[light.editor.syntax]
+keyword = { color = "#9C2494", bold = true, italic = false }
+function = { color = "#266BBD", bold = false, italic = false }
+type = { color = "#298580", bold = false, italic = false }
+attribute = { color = "#80661A", bold = false, italic = false }
+variable = { color = "#26599E", bold = false, italic = false }
+constant = { color = "#6633A8", bold = false, italic = false }
+number = { color = "#1A4DCC", bold = false, italic = false }
+string = { color = "#29802E", bold = false, italic = false }
+character = { color = "#29802E", bold = false, italic = false }
+comment = { color = "#808080", bold = false, italic = true }
+
+[light.markdown]
+body-font = { family = "", size = 16.0 }
+mono-font = { family = "" }
+heading-scales = [2.0, 1.6, 1.35, 1.15, 1.0, 0.9]
+line-spacing = 4.0
+paragraph-spacing = 10.0
+max-width = 860.0
+heading-numbering = false
+
+[light.markdown.colors]
+background = "#FFFFFF"
+text = "#333333"
+secondary-text = "#777777"
+heading = "#222222"
+link = "#4183C4"
+code-background = "#F6F8FA"
+code-text = "#24292E"
+quote-bar = "#DFE2E5"
+highlight = "#FFF59D"
+rule = "#E1E4E8"
+table-border = "#DFE2E5"
+table-header = "#F6F8FA"
+selection = "#B3D7FF"
+note = "#0969DA"
+tip = "#1A7F37"
+important = "#8250DF"
+warning = "#9A6700"
+caution = "#CF222E"
+
+[light.markdown.code-tokens]
+keyword = "#A626A4"
+string = "#50A14F"
+comment = "#A0A1A7"
+number = "#986801"
+function = "#4078F2"
+"function.call" = "#4078F2"
+type = "#C18401"
+constant = "#986801"
+"variable.builtin" = "#E45649"
+property = "#E45649"
+operator = "#383A42"
+constructor = "#C18401"
+attribute = "#986801"
+tag = "#E45649"
+boolean = "#986801"
+
+[light.terminal]

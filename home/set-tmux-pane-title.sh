@@ -15,4 +15,4 @@ else
   title="$(basename "$PWD")"
 fi
 
-tmux select-pane -T "$title"
+tmux select-pane -t "$TMUX_PANE" -T "$title"

@@ -265,9 +265,10 @@ alias claude="${HOME}/.local/bin/claude"
 USE_BUILTIN_RIPGREP=1
 alias codexd="codex --dangerously-bypass-approvals-and-sandbox"
 alias geminid="gemini --yolo"
-alias clauded="claude --permission-mode auto --model opus --remote-control --name $(basename $PWD)-$(sol print workspace-name)"
+alias clauded="claude --permission-mode auto --model opus --remote-control --name $(basename $PWD)-$(rfleet print workspace-name)"
 export CLAUDE_CODE_DISABLE_TERMINAL_TITLE=1
-source <(~/.local/bin/sol completion zsh)
+source <(rfleet completion zsh)
+source <("$HOME/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS/rex" completion zsh)
 export RTK_HOOK_AUDIT=1
 
 # hunk related alias

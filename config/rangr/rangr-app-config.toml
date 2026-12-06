@@ -1,0 +1,36 @@
+mirror_path = '${HOME}/github/ctx/mirror'
+# Theme file: ~/.config/rangr/themes/<theme>.toml. Light/dark is the app's toggle,
+# saved as `appearance` in rangr-app-state.toml.
+theme = 'default'
+
+[agent_status_colors]
+done = '#0A84FF'
+idle = 'lightGray'
+running = 'green'
+waiting = '#FF8C00'
+
+[ui.explorer]
+# Pill colors live in ~/.config/rangr/themes/default.toml ([*.explorer]).
+decoration_mode = 'git-branch'
+
+[ui.font]
+family = 'PT Sans'
+size = 13.0
+
+[ui.notification]
+agent_waiting_sound = ''
+agent_waiting_sound_enabled = true
+
+[ui.workspace_bar]
+background = '#3a3a3c'
+border = 'blue'
+selected_background = '#1e6b35'
+
+[workspace.terminal.tmux.new_pane]
+init_script = ''
+
+[workspace.terminal.tmux.new_session]
+init_script = 'clauded'
+
+[workspace.terminal.tmux.session]
+name = 'ts-{workspace.name}'
