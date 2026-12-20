@@ -8,7 +8,7 @@ brew install gh neovim lua ripgrep sqlite3 fpp tmux stow ast-grep luarocks jj di
 # replace common CLI tools with newer variants
 # https://www.youtube.com/watch?v=2OHrTQVlRMg
 # bat is replacement for cat - https://www.youtube.com/watch?v=mmqDYw9C30I
-brew install lazygit bat entr eza tree atuin git-diff git-delta
+brew install lazygit bat entr eza tree atuin git-delta
 
 #install Jetbrains mono font
 brew install --cask font-jetbrains-mono
@@ -55,7 +55,7 @@ if [ ! -d "~/dotfiles" ] ; then
 fi
 
 if [ ! -d "~/github/env-setup/tokyo-night.yazi" ] ; then
-  git clone https://github.com/BennyOe/tokyo-night.yazi.git ~/github/env-setup/tokyo-night.yazi 
+  git clone https://github.com/BennyOe/tokyo-night.yazi.git ~/github/env-setup/tokyo-night.yazi
 fi
 
 if [ ! -d "~/.config/yazi/flavors/tokyo-night.yazi" ] ; then
@@ -114,7 +114,7 @@ stow  --verbose --target ~/.config/ghostty/ ghostty
 #install aicommit2
 if command -v npm >/dev/null 2>&1; then
   npm install -g aicommit2
-fi 
+fi
 
 # Install Rust and related components.
 brew install rustup
@@ -151,4 +151,3 @@ brew install mise
 source ~/dotfiles/setup_vibe.sh
 
 source ~/.zshrc
-

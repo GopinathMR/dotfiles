@@ -267,8 +267,15 @@ alias codexd="codex --dangerously-bypass-approvals-and-sandbox"
 alias geminid="gemini --yolo"
 alias clauded="claude --permission-mode auto --model opus --remote-control --name $(basename $PWD)-$(rfleet print workspace-name)"
 export CLAUDE_CODE_DISABLE_TERMINAL_TITLE=1
-source <(rfleet completion zsh)
-source <("$HOME/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS/rex" completion zsh)
+
+if command -v rfleet >/dev/null 2>&1; then
+  source <(rfleet completion zsh)
+fi
+
+export REX_FILE="${HOME}/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS/rex"
+if [[ -f "$REX_FILE" ]]; then
+source <("${REX_FILE}" completion zsh)
+fi
 export RTK_HOOK_AUDIT=1
 
 # hunk related alias
@@ -281,7 +288,7 @@ if [ -f '${HOME}/google-cloud-sdk/path.zsh.inc' ]; then . '${HOME}/google-cloud-
 # The next line enables shell command completion for gcloud.
 if [ -f '${HOME}/google-cloud-sdk/completion.zsh.inc' ]; then . '${HOME}/google-cloud-sdk/completion.zsh.inc'; fi
 
-#direnv 
+#direnv
 if command -v direnv >/dev/null 2>&1; then
   eval "$(direnv hook zsh)"
 fi
@@ -308,7 +315,7 @@ export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/b
 ~/dotfiles/home/set-tmux-pane-title.sh
 
 # create a section which allows you to have company specific zshrc script which is sourced at the end.
-if [ -f "$HOME/.company" ]; then 
+if [ -f "$HOME/.company" ]; then
   export COMPANY_NAME=$(cat $HOME/.company)
 else
   echo "create a file $HOME/.company with name of the company and create company specific zshrc file in $HOME/zshrc_<companyName>"
@@ -318,6 +325,4 @@ if [[ -n $COMPANY_NAME ]]; then
   if [ -f "${HOME}/.zshrc_${COMPANY_NAME}" ]; then source "${HOME}/.zshrc_${COMPANY_NAME}"; fi
 fi
 
-
-# Added by Antigravity CLI installer
-export PATH="/Users/gopinath/.local/bin:$PATH"
+export PATH="${HOME}/.local/bin:$PATH"
