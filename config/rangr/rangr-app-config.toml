@@ -9,6 +9,10 @@ idle = 'lightGray'
 running = 'green'
 waiting = '#FF8C00'
 
+[ui]
+# Hold ⌥ alone this long (milliseconds) to show the workspace/agent jump labels.
+alt_hold_ms = 100
+
 [ui.explorer]
 # Pill colors live in ~/.config/rangr/themes/default.toml ([*.explorer]).
 decoration_mode = 'git-branch'
@@ -33,4 +37,4 @@ init_script = ''
 init_script = 'clauded'
 
 [workspace.terminal.tmux.session]
-name = 'ts-{workspace.name}'
+name = '{workspace.name}'

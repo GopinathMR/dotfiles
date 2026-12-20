@@ -1,1 +1,3 @@
 rangr-app-state.toml
+*.txt
+trusted-extensions.toml

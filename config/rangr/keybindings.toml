@@ -1,0 +1,9 @@
+# Sol keyboard shortcuts. Edit, then relaunch Sol.
+# A key is modifiers + one key: cmd, shift, ctrl, opt, e.g. "cmd+shift+e". "" means no key.
+[keys]
+save = "cmd+s"
+find_file = "cmd+p"
+toggle_sidebar = "ctrl+cmd+s"
+toggle_theme = ""
+show_editor = "cmd+shift+e"
+show_terminal = "cmd+shift+t"
