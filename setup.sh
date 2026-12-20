@@ -94,15 +94,19 @@ fi
 
 # lazy vim customizations steps
 cd ~/dotfiles
-stow --verbose home
-stow  --verbose --target ~/.config/nvim/lua/plugins nvim/plugins
-stow  --verbose --target ~/.config/nvim nvim
+stow --verbose --target ${HOME} home
+
+mkdir -p ~/.config/nvim
+stow  --verbose --target ~/.config/nvim/ nvim
 
 mkdir -p ~/.config/lazygit
 stow  --verbose --target ~/.config/lazygit/ lazygit
 
 mkdir -p ~/.config/ghostty
 stow  --verbose --target ~/.config/ghostty/ ghostty
+
+mkdir -p ~/.config/hunk
+stow  --verbose --target ~/.config/hunk hunk
 
 #if [ ! -d "~/github/env-setup/dev-environment-files" ] ; then
 #  git clone https://github.com/josean-dev/dev-environment-files.git ~/github/env-setup/dev-environment-files
